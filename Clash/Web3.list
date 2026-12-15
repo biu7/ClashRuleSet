@@ -88,6 +88,14 @@ DOMAIN-SUFFIX,bnbstatic.com
 # > Aster
 DOMAIN-SUFFIX,asterdex.com
 
+# > Ondo
+DOMAIN-SUFFIX,ondoperps.xyz
+DOMAIN-SUFFIX,ondo.finance
+
+# > Lighter
+DOMAIN-SUFFIX,lighter.xyz
+DOMAIN-SUFFIX,elliot.ai
+
 # > BitGet
 DOMAIN-SUFFIX, bitget.com
 DOMAIN-SUFFIX, bitget.org
